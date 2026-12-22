@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verified Jobs detector thresholds",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "duplicate_threshold": {
+      "type": "integer",
+      "minimum": 2
+    },
+    "iqr_k": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "min_corpus": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "z_threshold": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  }
+}

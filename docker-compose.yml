@@ -1,0 +1,6 @@
+services:
+  verified-jobs:
+    build: .
+    image: verified-jobs:local
+    # Demo run over fictional sample listings; no ports, no network needed.
+    command: ["python3", "src/scoring.py", "data/sample_jobs.json"]

@@ -77,3 +77,12 @@ python3 src/scoring.py data/sample_jobs.json     # scores + anomaly flags
 python3 eval/evaluate.py                         # measured precision/recall/F1
 for t in tests/test_*.py; do python3 "$t"; done  # or: python3 -m pytest tests/ -q
 ```
+
+## Releases, packages & container
+
+- **Live product:** [beecome.me/jobs](https://beecome.me/jobs) — this repo is the fictional sample-data demo of the verification model only.
+- **Releases:** [github.com/c00mbs/verified-jobs-pipeline/releases](https://github.com/c00mbs/verified-jobs-pipeline/releases) — history in [`CHANGELOG.md`](CHANGELOG.md) (current version 0.2.0). No GitHub Release has been published yet; the tag-driven release workflow ready to land is in [`docs/RELEASING.md`](docs/RELEASING.md).
+- **Package:** not published to PyPI. Runtime is Python 3.10+ standard library only — `requirements.txt` is intentionally empty of runtime dependencies, and the single optional dev dependency is exact-pinned (`pytest==8.3.4` in `pyproject.toml` and `requirements-dev.txt`), which is the lock for this repo: there is no dependency tree to resolve.
+- **Container:** `docker build -t verified-jobs . && docker run --rm verified-jobs`, or `docker compose run --rm verified-jobs`. The image runs the demo verification over the fictional sample as a non-root user. The tag-driven GHCR publish workflow ready to land is in [`docs/RELEASING.md`](docs/RELEASING.md).
+- **Config:** [`config.example.json`](config.example.json) (schema: [`config.schema.json`](config.schema.json)). No API keys, no live scraping, no network calls. `.env*` and `config.json` are git-ignored.
+- **Benchmarks:** `python3 scripts/bench.py` times anomaly detection + scoring over the 124-listing fictional eval set on this machine only. Measured precision/recall/F1 and limits are above and in [`RESULTS.md`](RESULTS.md).
