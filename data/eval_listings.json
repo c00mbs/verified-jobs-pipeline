@@ -1,0 +1,1242 @@
+[
+ {
+  "employer": "Example Employer 104",
+  "title": "Warehouse Lead",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 17175,
+  "last_checked": "2026-12-19",
+  "label": 1,
+  "family": "salary_implausible_low"
+ },
+ {
+  "employer": "Example Employer 098",
+  "title": "Logistics Coordinator",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 161728,
+  "last_checked": "2026-12-17",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 084",
+  "title": "Inventory Analyst",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 81145,
+  "last_checked": "2026-11-29",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 112",
+  "title": "Operations Manager",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 65335,
+  "last_checked": "2026-11-13",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 027",
+  "title": "Customer Service Lead",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 52837,
+  "last_checked": "2026-11-27",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 3",
+  "title": "Logistics Coordinator",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 56179,
+  "last_checked": "2026-12-11",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 099",
+  "title": "Store Manager",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 8462,
+  "last_checked": "2026-12-13",
+  "label": 1,
+  "family": "salary_implausible_low"
+ },
+ {
+  "employer": "Example Employer 030",
+  "title": "Operations Manager",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 53031,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 019",
+  "title": "Shift Supervisor",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 38599,
+  "last_checked": "2026-12-06",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 040",
+  "title": "Logistics Coordinator",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 65612,
+  "last_checked": "2026-12-04",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 1",
+  "title": "Assistant Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 58830,
+  "last_checked": "2026-12-20",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Duplicator 2",
+  "title": "Customer Service Lead",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 82968,
+  "last_checked": "2026-12-15",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Duplicator 3",
+  "title": "Logistics Coordinator",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 56179,
+  "last_checked": "2026-12-11",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 089",
+  "title": "Inventory Analyst",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 97401,
+  "last_checked": "2026-11-20",
+  "label": 0,
+  "family": "normal_borderline_age"
+ },
+ {
+  "employer": "Example Employer 010",
+  "title": "Inventory Analyst",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 60469,
+  "last_checked": "2026-11-30",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 105",
+  "title": "Warehouse Lead",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 44054,
+  "last_checked": "2026-09-26",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 075",
+  "title": "Inventory Analyst",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 89475,
+  "last_checked": "2026-12-19",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 094",
+  "title": "Assistant Manager",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 252930,
+  "last_checked": "2026-12-17",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 041",
+  "title": "Warehouse Lead",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 74256,
+  "last_checked": "2026-12-02",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 066",
+  "title": "Store Manager",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 35779,
+  "last_checked": "2026-11-29",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 077",
+  "title": "Shift Supervisor",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 103187,
+  "last_checked": "2026-12-13",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 012",
+  "title": "Assistant Manager",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 66416,
+  "last_checked": "2026-12-17",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 043",
+  "title": "Warehouse Lead",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 62382,
+  "last_checked": "2026-12-07",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 074",
+  "title": "Shift Supervisor",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 101587,
+  "last_checked": "2026-12-09",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 057",
+  "title": "Logistics Coordinator",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 65700,
+  "last_checked": "2026-12-17",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 014",
+  "title": "Store Manager",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 58370,
+  "last_checked": "2026-11-28",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 001",
+  "title": "Logistics Coordinator",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 69262,
+  "last_checked": "2026-12-12",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 1",
+  "title": "Assistant Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 58830,
+  "last_checked": "2026-12-20",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 021",
+  "title": "Shift Supervisor",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 87366,
+  "last_checked": "2026-12-13",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 062",
+  "title": "Logistics Coordinator",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 83605,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 3",
+  "title": "Logistics Coordinator",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 56179,
+  "last_checked": "2026-12-11",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 064",
+  "title": "Warehouse Lead",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 85018,
+  "last_checked": "2026-12-15",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 065",
+  "title": "Operations Manager",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 34000,
+  "last_checked": "2026-11-30",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 023",
+  "title": "Store Manager",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 48557,
+  "last_checked": "2026-12-07",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 071",
+  "title": "Customer Service Lead",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 104621,
+  "last_checked": "2026-11-30",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 1",
+  "title": "Assistant Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 58830,
+  "last_checked": "2026-12-20",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 047",
+  "title": "Warehouse Lead",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 80594,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 053",
+  "title": "Operations Manager",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 96517,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 016",
+  "title": "Inventory Analyst",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 68969,
+  "last_checked": "2026-11-29",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 2",
+  "title": "Customer Service Lead",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 82968,
+  "last_checked": "2026-12-15",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 005",
+  "title": "Shift Supervisor",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 76681,
+  "last_checked": "2026-12-20",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 013",
+  "title": "Inventory Analyst",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 60087,
+  "last_checked": "2026-12-09",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 072",
+  "title": "Assistant Manager",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 72727,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 025",
+  "title": "Store Manager",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 109109,
+  "last_checked": "2026-12-20",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 088",
+  "title": "Logistics Coordinator",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 88450,
+  "last_checked": "2026-11-25",
+  "label": 0,
+  "family": "normal_borderline_age"
+ },
+ {
+  "employer": "Example Employer 037",
+  "title": "Operations Manager",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 81823,
+  "last_checked": "2026-12-10",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 106",
+  "title": "Warehouse Lead",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 34000,
+  "last_checked": "2026-08-27",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 002",
+  "title": "Store Manager",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 68715,
+  "last_checked": "2026-11-27",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 038",
+  "title": "Logistics Coordinator",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 81342,
+  "last_checked": "2026-12-02",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 079",
+  "title": "Logistics Coordinator",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 75955,
+  "last_checked": "2026-11-29",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 109",
+  "title": "Store Manager",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 73672,
+  "last_checked": "2026-08-28",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 090",
+  "title": "Customer Service Lead",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 83948,
+  "last_checked": "2026-11-21",
+  "label": 0,
+  "family": "normal_borderline_age"
+ },
+ {
+  "employer": "Example Employer 067",
+  "title": "Shift Supervisor",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 78766,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 008",
+  "title": "Customer Service Lead",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 67428,
+  "last_checked": "2026-12-09",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 046",
+  "title": "Warehouse Lead",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 38199,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 048",
+  "title": "Operations Manager",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 91353,
+  "last_checked": "2026-12-19",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 058",
+  "title": "Store Manager",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 59594,
+  "last_checked": "2026-12-01",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 039",
+  "title": "Operations Manager",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 70267,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 100",
+  "title": "Logistics Coordinator",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 16861,
+  "last_checked": "2026-12-11",
+  "label": 1,
+  "family": "salary_implausible_low"
+ },
+ {
+  "employer": "Example Employer 096",
+  "title": "Shift Supervisor",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 370496,
+  "last_checked": "2026-12-08",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Duplicator 2",
+  "title": "Customer Service Lead",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 82968,
+  "last_checked": "2026-12-15",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 068",
+  "title": "Logistics Coordinator",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 77997,
+  "last_checked": "2026-12-01",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 078",
+  "title": "Shift Supervisor",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 66827,
+  "last_checked": "2026-12-20",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 097",
+  "title": "Inventory Analyst",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 157838,
+  "last_checked": "2026-12-10",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 091",
+  "title": "Customer Service Lead",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 258284,
+  "last_checked": "2026-12-09",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 015",
+  "title": "Assistant Manager",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 58088,
+  "last_checked": "2026-12-06",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 082",
+  "title": "Operations Manager",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 61540,
+  "last_checked": "2026-12-13",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 110",
+  "title": "Assistant Manager",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 89108,
+  "last_checked": "2026-10-07",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 031",
+  "title": "Customer Service Lead",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 62769,
+  "last_checked": "2026-12-09",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 020",
+  "title": "Customer Service Lead",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 97697,
+  "last_checked": "2026-12-13",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 081",
+  "title": "Inventory Analyst",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 80499,
+  "last_checked": "2026-12-06",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 026",
+  "title": "Inventory Analyst",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 65181,
+  "last_checked": "2026-11-26",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 032",
+  "title": "Store Manager",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 72662,
+  "last_checked": "2026-12-13",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 102",
+  "title": "Store Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 16927,
+  "last_checked": "2026-12-07",
+  "label": 1,
+  "family": "salary_implausible_low"
+ },
+ {
+  "employer": "Example Employer 006",
+  "title": "Customer Service Lead",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 96911,
+  "last_checked": "2026-12-10",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 009",
+  "title": "Store Manager",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 34000,
+  "last_checked": "2026-12-08",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 029",
+  "title": "Shift Supervisor",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 84319,
+  "last_checked": "2026-12-14",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 045",
+  "title": "Logistics Coordinator",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 67344,
+  "last_checked": "2026-12-17",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 095",
+  "title": "Logistics Coordinator",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 291597,
+  "last_checked": "2026-12-13",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 070",
+  "title": "Assistant Manager",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 97810,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 003",
+  "title": "Logistics Coordinator",
+  "location": "Philadelphia, PA",
+  "source": "employer careers page",
+  "salary": 67931,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 061",
+  "title": "Operations Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 34000,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 101",
+  "title": "Shift Supervisor",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 12944,
+  "last_checked": "2026-12-17",
+  "label": 1,
+  "family": "salary_implausible_low"
+ },
+ {
+  "employer": "Example Employer 033",
+  "title": "Shift Supervisor",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 93155,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 054",
+  "title": "Operations Manager",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 67117,
+  "last_checked": "2026-12-19",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 036",
+  "title": "Inventory Analyst",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 62299,
+  "last_checked": "2026-12-08",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 1",
+  "title": "Assistant Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 58830,
+  "last_checked": "2026-12-20",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Duplicator 2",
+  "title": "Customer Service Lead",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 82968,
+  "last_checked": "2026-12-15",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 092",
+  "title": "Assistant Manager",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 226042,
+  "last_checked": "2026-12-10",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 059",
+  "title": "Inventory Analyst",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 83778,
+  "last_checked": "2026-11-28",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 028",
+  "title": "Store Manager",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 80326,
+  "last_checked": "2026-12-04",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 042",
+  "title": "Logistics Coordinator",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 81868,
+  "last_checked": "2026-12-07",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 049",
+  "title": "Assistant Manager",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 82997,
+  "last_checked": "2026-12-14",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 034",
+  "title": "Shift Supervisor",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 34000,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 007",
+  "title": "Assistant Manager",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 88595,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 024",
+  "title": "Warehouse Lead",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 47825,
+  "last_checked": "2026-12-01",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 111",
+  "title": "Inventory Analyst",
+  "location": "Trenton, NJ",
+  "source": "aggregator",
+  "salary": 70128,
+  "last_checked": "2026-11-13",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 018",
+  "title": "Inventory Analyst",
+  "location": "Philadelphia, PA",
+  "source": "aggregator",
+  "salary": 41080,
+  "last_checked": "2026-12-02",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 055",
+  "title": "Operations Manager",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 34818,
+  "last_checked": "2026-12-15",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 083",
+  "title": "Customer Service Lead",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 59665,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 011",
+  "title": "Customer Service Lead",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 70361,
+  "last_checked": "2026-12-13",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 107",
+  "title": "Warehouse Lead",
+  "location": "Allentown, PA",
+  "source": "employer careers page",
+  "salary": 41830,
+  "last_checked": "2026-10-01",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 085",
+  "title": "Operations Manager",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 82587,
+  "last_checked": "2026-11-21",
+  "label": 0,
+  "family": "normal_borderline_age"
+ },
+ {
+  "employer": "Example Employer 073",
+  "title": "Shift Supervisor",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 106919,
+  "last_checked": "2026-11-28",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 076",
+  "title": "Store Manager",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 76702,
+  "last_checked": "2026-11-29",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 051",
+  "title": "Assistant Manager",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 101831,
+  "last_checked": "2026-12-11",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Duplicator 3",
+  "title": "Logistics Coordinator",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 56179,
+  "last_checked": "2026-12-11",
+  "label": 1,
+  "family": "duplicate_cluster"
+ },
+ {
+  "employer": "Example Employer 069",
+  "title": "Warehouse Lead",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 79746,
+  "last_checked": "2026-12-12",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 080",
+  "title": "Store Manager",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 52832,
+  "last_checked": "2026-11-28",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 017",
+  "title": "Customer Service Lead",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 86980,
+  "last_checked": "2026-12-08",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 060",
+  "title": "Shift Supervisor",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 66877,
+  "last_checked": "2026-12-08",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 108",
+  "title": "Warehouse Lead",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 81788,
+  "last_checked": "2026-10-01",
+  "label": 1,
+  "family": "stale"
+ },
+ {
+  "employer": "Example Employer 022",
+  "title": "Operations Manager",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 60512,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 093",
+  "title": "Assistant Manager",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 327724,
+  "last_checked": "2026-12-16",
+  "label": 1,
+  "family": "salary_inflated"
+ },
+ {
+  "employer": "Example Employer 052",
+  "title": "Logistics Coordinator",
+  "location": "Camden, NJ",
+  "source": "employer careers page",
+  "salary": 57157,
+  "last_checked": "2026-12-16",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 103",
+  "title": "Warehouse Lead",
+  "location": "Vineland, NJ",
+  "source": "employer careers page",
+  "salary": 9759,
+  "last_checked": "2026-12-09",
+  "label": 1,
+  "family": "salary_implausible_low"
+ },
+ {
+  "employer": "Example Employer 087",
+  "title": "Operations Manager",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 53295,
+  "last_checked": "2026-11-21",
+  "label": 0,
+  "family": "normal_borderline_age"
+ },
+ {
+  "employer": "Example Employer 086",
+  "title": "Inventory Analyst",
+  "location": "Wilmington, DE",
+  "source": "employer careers page",
+  "salary": 61680,
+  "last_checked": "2026-11-20",
+  "label": 0,
+  "family": "normal_borderline_age"
+ },
+ {
+  "employer": "Example Employer 044",
+  "title": "Store Manager",
+  "location": "Vineland, NJ",
+  "source": "aggregator",
+  "salary": 57056,
+  "last_checked": "2026-11-29",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 050",
+  "title": "Operations Manager",
+  "location": "Wilmington, DE",
+  "source": "aggregator",
+  "salary": 90949,
+  "last_checked": "2026-12-08",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 004",
+  "title": "Logistics Coordinator",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 69400,
+  "last_checked": "2026-12-03",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 063",
+  "title": "Logistics Coordinator",
+  "location": "Camden, NJ",
+  "source": "aggregator",
+  "salary": 83852,
+  "last_checked": "2026-12-18",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 056",
+  "title": "Store Manager",
+  "location": "Trenton, NJ",
+  "source": "employer careers page",
+  "salary": 71334,
+  "last_checked": "2026-12-15",
+  "label": 0,
+  "family": "normal"
+ },
+ {
+  "employer": "Example Employer 035",
+  "title": "Logistics Coordinator",
+  "location": "Allentown, PA",
+  "source": "aggregator",
+  "salary": 114600,
+  "last_checked": "2026-11-26",
+  "label": 0,
+  "family": "normal"
+ }
+]

@@ -1,0 +1,4 @@
+# No runtime dependencies: this project uses only the Python 3.10+ standard
+# library. The single optional dev dependency (pytest, for test collection;
+# tests also run as plain scripts) is pinned in pyproject.toml under
+# [project.optional-dependencies] dev.
