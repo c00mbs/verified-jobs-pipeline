@@ -10,7 +10,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Verification-model tests (sample data only, no network)
-        run: python3 tests/test_verify.py && python3 tests/test_verify_edges.py
+      - name: Tests (sample/fictional data only, no network)
+        run: for t in tests/test_*.py; do python3 "$t" || exit 1; done
       - name: Demo run on fictional sample listings
-        run: python3 src/verify.py data/sample_jobs.json
+        run: python3 src/verify.py data/sample_jobs.json && python3 src/scoring.py data/sample_jobs.json
+      - name: Anomaly-detection evaluation on labeled fictional set
+        run: python3 eval/evaluate.py
