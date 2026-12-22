@@ -25,6 +25,9 @@ fictional eval set. Nothing is estimated or projected.
 ```
 n=124  anomalous=34  TP=32 FP=0 FN=2 TN=90
 precision=1.000  recall=0.941  F1=0.970
+bootstrap 95% CI precision: [1.000, 1.000]
+bootstrap 95% CI recall: [0.848, 1.000]
+bootstrap 95% CI f1: [0.918, 1.000]
 flagged by family:
   duplicate_cluster        12/12
   normal                   0/84
@@ -38,6 +41,13 @@ The 2 misses are the borderline stale listings (34–40 days): inside the
 age IQR fence, so the distribution rules do not separate them from the
 oldest normals. That is the expected failure mode of a corpus-relative
 rule — "stale" is only anomalous relative to peers.
+
+Bootstrap intervals are 2,000 seeded resamples of (predicted, gold)
+pairs (`bootstrap_ci` in `eval/evaluate.py`): sampling uncertainty of
+the metrics on this synthetic set, not detector uncertainty on new
+corpora and not evidence about real listings. Precision's interval is
+degenerate because FP=0 in every resample — a property of the
+separable synthetic families, stated rather than hidden.
 
 ## Threshold sensitivity (same set, config varied)
 

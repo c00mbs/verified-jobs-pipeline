@@ -6,7 +6,7 @@ import sys
 
 sys.path.insert(0, "eval")
 sys.path.insert(0, "src")
-from evaluate import evaluate
+from evaluate import evaluate, bootstrap_ci
 
 ROWS = json.load(open(os.path.join("data", "eval_listings.json")))
 
@@ -32,6 +32,16 @@ def test_metrics_are_consistent():
 def test_per_family_counts_sum_to_n():
     m = evaluate(ROWS)
     assert sum(c["n"] for c in m["per_family"].values()) == m["n"]
+
+
+def test_bootstrap_ci_is_seeded_and_bounded():
+    a = bootstrap_ci(ROWS, reps=200)
+    b = bootstrap_ci(ROWS, reps=200)
+    assert a == b  # seeded: same input, same interval
+    m = evaluate(ROWS)
+    for key in ("precision", "recall", "f1"):
+        lo, hi = a[key]
+        assert 0.0 <= lo <= hi <= 1.0
 
 
 if __name__ == "__main__":

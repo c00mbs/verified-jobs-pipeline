@@ -51,7 +51,10 @@ Thresholds are config, not constants buried in code (`config.example.json`).
 ## Measured results
 On the labeled fictional eval set (124 listings, 34 anomalous by
 construction), default config: **precision 1.000, recall 0.941, F1 0.970**
-(TP=32, FP=0, FN=2, TN=90). The 2 misses are borderline-stale listings
+(TP=32, FP=0, FN=2, TN=90; seeded bootstrap 95% CIs over
+prediction/label pairs: precision [1.000, 1.000], recall
+[0.848, 1.000], F1 [0.918, 1.000] — sampling uncertainty on this
+synthetic set only, printed by `python3 eval/evaluate.py`). The 2 misses are borderline-stale listings
 inside the age fence. Precision 1.000 reflects how separable the injected
 synthetic families are — it is not a claim about real listings.
 [RESULTS.md](RESULTS.md) has the full method, per-family breakdown,

@@ -10,6 +10,7 @@ import json
 import os
 import sys
 from collections import Counter
+import random
 from datetime import date
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
@@ -41,6 +42,36 @@ def evaluate(rows, today=TODAY, config=None):
                                       sorted(per_family.items())}}
 
 
+def bootstrap_ci(rows, today=TODAY, config=None, reps=2000, seed=20261222):
+    """Seeded bootstrap 95% CIs for precision/recall/F1.
+
+    Resamples (predicted, gold) pairs with replacement. This measures
+    sampling uncertainty of the metrics on this synthetic set only; it
+    does not re-run the corpus-relative detector on resampled corpora
+    and says nothing about real listings.
+    """
+    results = detect(rows, today, config)
+    pairs = [(bool(r["flagged"]), bool(row["label"]))
+             for row, r in zip(rows, results)]
+    rng = random.Random(seed)
+    stats = {"precision": [], "recall": [], "f1": []}
+    for _ in range(reps):
+        sample = [pairs[rng.randrange(len(pairs))] for _ in pairs]
+        tp = sum(p and g for p, g in sample)
+        fp = sum(p and not g for p, g in sample)
+        fn = sum(not p and g for p, g in sample)
+        prec = tp / (tp + fp) if tp + fp else 0.0
+        rec = tp / (tp + fn) if tp + fn else 0.0
+        stats["precision"].append(prec)
+        stats["recall"].append(rec)
+        stats["f1"].append(2 * prec * rec / (prec + rec) if prec + rec else 0.0)
+    out = {}
+    for key, vals in stats.items():
+        vals.sort()
+        out[key] = (vals[int(0.025 * reps)], vals[min(reps - 1, int(0.975 * reps))])
+    return out
+
+
 if __name__ == "__main__":
     path = os.path.join(os.path.dirname(__file__), "..",
                         "data", "eval_listings.json")
@@ -52,6 +83,11 @@ if __name__ == "__main__":
           f"TP={m['tp']} FP={m['fp']} FN={m['fn']} TN={m['tn']}")
     print(f"precision={m['precision']:.3f}  recall={m['recall']:.3f}  "
           f"F1={m['f1']:.3f}")
+    ci = bootstrap_ci(rows)
+    for key in ("precision", "recall", "f1"):
+        lo, hi = ci[key]
+        print(f"bootstrap 95% CI {key}: [{lo:.3f}, {hi:.3f}] "
+              f"(2000 seeded resamples of prediction/label pairs)")
     print("flagged by family:")
     for family, c in m["per_family"].items():
         print(f"  {family:24s} {c['flagged']}/{c['n']}")
