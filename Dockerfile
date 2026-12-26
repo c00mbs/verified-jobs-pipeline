@@ -1,6 +1,6 @@
 # Demo image — runs verification over fictional sample data only.
 # No API keys, no live scraping, no network calls at runtime.
-FROM python:3.12-slim
+FROM python:3.15-slim
 WORKDIR /app
 COPY src ./src
 COPY data ./data
